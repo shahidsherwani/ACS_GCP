@@ -9,6 +9,10 @@ A comprehensive comparison project demonstrating identical applications deployed
 
 ---
 
+## My contribution
+
+In this academic team project, I deployed the same Node.js application to Google App Engine and Google Kubernetes Engine. I worked with container images, deployment configuration, Kubernetes manifests, and autoscaling. I compared deployment complexity and estimated costs under simulated workload scenarios. The cost figures are estimates, not measured cloud bills.
+
 ## 📚 Table of Contents
 
 - [Overview](#overview)
@@ -131,6 +135,9 @@ curl http://<external-ip>
 ### Run Locally
 
 ```bash
+git clone https://github.com/shahidsherwani/ACS_GCP.git
+cd ACS_GCP
+
 # Install dependencies
 npm install
 
