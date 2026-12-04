@@ -13,6 +13,18 @@ A comprehensive comparison project demonstrating identical applications deployed
 
 In this academic team project, I deployed the same Node.js application to Google App Engine and Google Kubernetes Engine. I worked with container images, deployment configuration, Kubernetes manifests, and autoscaling. I compared deployment complexity and estimated costs under simulated workload scenarios. The cost figures are estimates, not measured cloud bills.
 
+## Application preview
+
+![GCP comparison application running locally in GAE simulation mode](docs/screenshots/local-gae-comparison.jpg)
+
+Actual Node.js application running locally in GAE simulation mode.
+
+![Feature comparison table in the local GCP comparison application](docs/screenshots/feature-comparison.jpg)
+
+The comparison table reflects the academic application's documented assumptions. Cloud pricing, platform features and production behavior may vary by configuration and over time. These screenshots show a local run, not a live GCP deployment or measured cloud costs.
+
+See [COMPARISON.md](docs/COMPARISON.md) for the project's detailed comparison.
+
 ## 📚 Table of Contents
 
 - [Overview](#overview)
